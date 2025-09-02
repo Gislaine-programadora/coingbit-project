@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coingbit (BNIT) & BBC</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>Projeto Coingbit (BNIT) & BBC</h1>
+
+  <section id="bnit-section">
+    <h2>Coingbit (BNIT)</h2>
+    <p>Supply: 2.987.500 BNIT</p>
+    <p>Preço Atual: <span id="price-bnit">Carregando...</span> USD</p>
+    <p>Crescimento: 46%</p>
+    <p>Preço para compra: 15 USD para 0.0000200 BNIT</p>
+    <p>Endereço do contrato: <code id="address-bnit">-</code></p>
+    <button id="buy-bnit">Comprar BNIT</button>
+    <canvas id="chartBNIT" width="600" height="300"></canvas>
+  </section>
+
+  <section id="bbc-section">
+    <h2>BBC (BNB/USDT)</h2>
+    <p>Supply: 1.987.300 BBC</p>
+    <p>Preço Atual: <span id="price-bbc">Carregando...</span> USD</p>
+    <p>Preço para compra: 0.000002 USD</p>
+    <p>Endereço do contrato: <code id="address-bbc">-</code></p>
+    <button id="buy-bbc">Comprar BBC</button>
+    <canvas id="chartBBC" width="600" height="300"></canvas>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
